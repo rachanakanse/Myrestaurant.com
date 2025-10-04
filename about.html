@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The FlavorFiesta-Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: gainsboro;
+            scroll-behavior: smooth;
+        }
+        .striped-row:nth-child(even) {
+            background-color: rosybrown;
+        }
+        .section-title::after {
+            content:counter(name);
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color:crimson;
+            margin-top: 8px;
+            border-radius: 10000px;
+        }
+        .nav-active {
+            color: beige;
+            background-color:crimson;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="main.html" class="flex-shrink-0 text-2xl font-bold tracking-tight text-red-600">
+                    The FlavorFiesta
+                </a>
+
+                <div class="flex space-x-4">
+                    <a href="index.html" class="nav-active text-gray-600 hover:text-white px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">About</a>
+                    <a href="menu.html" class="text-gray-600 hover:bg-red-50 hover:text-red-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Menu</a>
+                    <a href="contact.html" class="text-gray-600 hover:bg-red-50 hover:text-red-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150 ease-in-out">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main class="max-w-7xl mx-auto p-4 sm:p-6 lg:p-8">
+        <section id="about" class="py-16">
+            <div class="bg-white p-6 md:p-10 rounded-xl shadow-lg">
+                <h2 class="section-title text-4xl font-extrabold text-red-600 mb-6">Welcome to The FlavorFiesta</h2>
+                <p class="text-xl italic text-gray-500 mb-8">
+                    Crafting comfort and excitement, one dish at a time.
+                </p>
+                
+                <img src="Ambience.jpg"
+                     alt="A placeholder image for restaurant interior ambiance." 
+                     class="mt-6 rounded-lg shadow-xl w-full h-auto object-cover border-4 border-red-100"/>
+
+                <h3 class="text-3xl font-bold text-gray-800 mt-10 mb-4">Our Story</h3>
+                <p class="text-lg leading-relaxed text-gray-700">
+                    Welcome to The FlavorFiesta, where we serve up delicious food with a smile. Our passion is creating a dining experience that's both comforting and exciting, using fresh, locally sourced ingredients to craft every dish. We believe that great food starts with quality and ends with a delighted customer.
+                </p>
+                <div class="mt-8 text-center">
+                    <a href="menu.html" class="inline-block px-8 py-3 bg-red-600 text-white font-semibold rounded-full shadow-lg hover:bg-red-700 transition duration-300">
+                        View Our Full Menu
+                    </a>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="bg-gray-800 text-white p-6 mt-8">
+        <div class="max-w-7xl mx-auto text-center text-sm">
+            &copy; 2024 The FlavorFiesta. All rights reserved. | <a href="index.html" class="hover:underline">Home</a>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The FlavorFiesta - Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #fff;
+            padding: 20px;
+            border-bottom: 2px solid #ddd;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #e74c3c;
+        }
+
+        main {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: #fff;
+            padding: 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #e74c3c;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 5px;
+        }
+
+        .menu-item {
+            display: flex; 
+            gap: 20px;
+            border-left: 4px solid #e74c3c;
+            padding-left: 15px;
+            margin-bottom: 15px;
+        }
+
+        .menu-item img {
+            width: 150px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 4px;
+        }
+
+        .item-details {
+            flex-grow: 1;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: #fff;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">The FlavorFiesta</div>
+            <ul>
+                <li><a href="#menu">Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="menu">
+            <h2>Our Menu</h2>
+            <div class="menu-item">
+                <img src="burger.jpg" alt="Classic Burger">
+                <div class="item-details">
+                    <h3>Classic Burger</h3>
+                    <h2>Rs.99</h2>
+                    <p>A juicy beef patty with fresh lettuce, tomato, onions, and our special house sauce on a toasted brioche bun. Served with a side of crispy fries.</p>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="wraps.webp" alt="Wraps">
+                <div class="item-details">
+                    <h3>Wraps</h3>
+                    <h2>Rs.120</h2>
+                Think crunchy cucumbers, juicy tomatoes, creamy hummus, and tangy olives all rolled into a soft tortilla. It’s not just tasty but also offers a nutrition-packed punch.
+            </div>
+            </div>
+            <div class="menu-item">
+                <img src="green salad.webp" alt="Green Salad">
+                <div class="item-details">
+                    <h3>Green Salad</h3>
+                    <h2>Rs.160</h2>
+                    <p>With a zippy dressing, tangy goat cheese, creamy avocado and juicy tomatoes! Plus crisp, crunchy cucumber and tender carrot ribbons. </p>
+                </div>
+            </div>
+            <div class="menu-item">
+                <img src="margherita-pizza.jpg" alt="Margherita Pizza">
+                <div class="item-details">
+                    <h3>Margherita Pizza</h3>
+                    <h2>Rs.210</h2>
+                    <p>Our classic thin-crust pizza with fresh mozzarella, basil leaves, and a tangy tomato sauce. Simple, yet perfect.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+</body>
+</html>
